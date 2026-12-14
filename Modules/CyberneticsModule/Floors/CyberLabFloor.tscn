@@ -1,0 +1,53 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Game/World/GameRoom.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Game/World/SubWorld.tscn" type="PackedScene" id=2]
+
+[node name="CyberLabFloor" instance=ExtResource( 2 )]
+
+[node name="CyberLabTunnel" parent="." index="0" instance=ExtResource( 1 )]
+self_modulate = Color( 0.7, 0.7, 0.7, 1 )
+roomName = "Crawlway"
+roomID = "cyberlab_tunnel"
+roomDescription = "The hole you and Ellis dug through the rock. Loose gravel trickles down from the ceiling whenever something heavy moves above. On one side the rough tunnel leads back up towards the mineshafts. On the other, the rock gives way to smooth, pale wall panels that look nothing like AlphaTech's work."
+roomSprite = 3
+roomColor = 8
+
+[node name="CyberLabHall" parent="." index="1" instance=ExtResource( 1 )]
+position = Vector2( 0, -64 )
+roomName = "Hidden lab"
+roomID = "cyberlab_hall"
+roomDescription = "A long corridor of seamless white panels, yellowed by age and coated in a fine layer of asteroid dust. Strip lights in the ceiling flicker back to life as you walk under them. Whoever built this place was here long before AlphaTech, and they left in a hurry."
+roomColor = 3
+
+[node name="CyberLabElevator" parent="." index="2" instance=ExtResource( 1 )]
+position = Vector2( 64, -64 )
+roomName = "Lab shaft"
+roomID = "cyberlab_elevator"
+roomDescription = "A wide vertical shaft bored straight up through the rock towards the prison's levels above. Fresh steel framing lines its walls."
+roomSprite = 3
+roomColor = 2
+
+[node name="CyberLabWorkshop" parent="." index="3" instance=ExtResource( 1 )]
+position = Vector2( -64, -64 )
+roomName = "Cybernetics workshop"
+roomID = "cyberlab_workshop"
+roomDescription = "A workshop lined with fabrication benches, robotic arms frozen mid-motion and racks of half-finished prosthetic limbs. Most of the equipment is dormant, but Ellis has run power cables in from somewhere and a few screens glow with strange, unfamiliar schematics."
+roomSprite = 1
+roomColor = 3
+
+[node name="CyberLabImplant" parent="." index="4" instance=ExtResource( 1 )]
+position = Vector2( 0, -128 )
+roomName = "Implant chamber"
+roomID = "cyberlab_implant"
+roomDescription = "A sterile room built around a single reclined chair. Above it hangs a ring of articulated surgical arms, each tipped with needles, cutters and things you don't have names for. A thick bundle of cables runs from the machine into the wall. It's dark and silent for now."
+roomSprite = 4
+roomColor = 3
+
+[node name="CyberLabRecords" parent="." index="5" instance=ExtResource( 1 )]
+position = Vector2( -64, -128 )
+roomName = "Records room"
+roomID = "cyberlab_records"
+roomDescription = "Rows of dead terminals and a desk buried under brittle printouts covered in a language you can't read. A faded logo on the wall shows a stylized eye inside a gear. Nobody has sat here in a very long time."
+roomSprite = 5
+roomColor = 3
