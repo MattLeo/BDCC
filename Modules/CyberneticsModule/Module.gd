@@ -27,6 +27,8 @@ func getFlags():
 		"lastShaftWorkDay": flag(FlagType.Number),
 		"askedAboutEllis": flag(FlagType.Bool),
 		"askedAboutLab": flag(FlagType.Bool),
+		"lastSalvageDay": flag(FlagType.Number),
+		"installedImplants": flag(FlagType.Dict), # {location: implantID}
 	}
 
 func _init():
@@ -40,6 +42,19 @@ func _init():
 		"res://Modules/CyberneticsModule/Scenes/CyberShaftWorkScene.gd",
 		"res://Modules/CyberneticsModule/Scenes/CyberEllisTalkScene.gd",
 		"res://Modules/CyberneticsModule/Scenes/CyberCrawlTunnelScene.gd",
+		"res://Modules/CyberneticsModule/Scenes/CyberWorkbenchScene.gd",
+		"res://Modules/CyberneticsModule/Scenes/CyberImplantMachineScene.gd",
+		"res://Modules/CyberneticsModule/Scenes/CyberSalvageScene.gd",
+	]
+	items = [
+		"res://Modules/CyberneticsModule/Items/CyberScrapAlloy.gd",
+		"res://Modules/CyberneticsModule/Items/CyberCircuitBoard.gd",
+		"res://Modules/CyberneticsModule/Items/CyberPowerCell.gd",
+		"res://Modules/CyberneticsModule/Items/CyberBioGel.gd",
+		"res://Modules/CyberneticsModule/Items/CyberImplantItem.gd",
+	]
+	statusEffects = [
+		"res://Modules/CyberneticsModule/StatusEffects/CyberImplantsStatus.gd",
 	]
 	characters = [
 		"res://Modules/CyberneticsModule/Characters/CyberEngineer.gd",

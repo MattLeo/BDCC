@@ -35,7 +35,11 @@ func _run():
 		
 		saynn("He hesitates, then holds out his hand. You shake it. His grip is weak and a little sweaty.")
 		
-		saynn("[say=cyberengineer]Thank you. Really. Next, I want to get the fabricators running. Then.. we'll see what this place can do.[/say]")
+		saynn("[say=cyberengineer]Thank you. Really. And now there's a proper power line down here too.[/say]")
+		
+		saynn("As if on cue, the workshop behind you comes alive. Fabricator screens flicker on, robotic arms twitch and reset, and somewhere in the next room the implant machine starts to hum.")
+		
+		saynn("[say=cyberengineer]If you bring me materials, scrap, circuit boards, power cells, anything that looks useful, I think we can build what they were building. And that chair can put it in you. If you want.[/say]")
 		
 		addButton("Continue", "Nice", "endthescene")
 

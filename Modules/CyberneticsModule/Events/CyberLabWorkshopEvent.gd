@@ -1,7 +1,7 @@
 extends EventBase
 
-# Ellis in the workshop, the elevator shaft task, and placeholders for the
-# workbench and implant machine (stages 3 and 4 of the build).
+# Ellis in the workshop, the elevator shaft task, the workbench, the implant
+# machine, and salvaging in the records room.
 
 func _init():
 	id = "CyberLabWorkshopEvent"
@@ -9,6 +9,7 @@ func _init():
 func registerTriggers(es):
 	es.addTrigger(self, Trigger.EnteringRoom, "cyberlab_workshop")
 	es.addTrigger(self, Trigger.EnteringRoom, "cyberlab_implant")
+	es.addTrigger(self, Trigger.EnteringRoom, "cyberlab_records")
 
 func run(_triggerID, _args):
 	var stage = getModuleFlag("CyberneticsModule", "questStage", 0)
@@ -16,7 +17,21 @@ func run(_triggerID, _args):
 		stage = 0
 	
 	if(GM.pc.getLocation() == "cyberlab_implant"):
-		addDisabledButton("Implant machine", "The machine is dark. Ellis hasn't got it powered yet")
+		if(stage >= 5):
+			addButtonUnlessLate("Implant machine", "Install or remove cybernetic implants", "implant")
+		else:
+			addDisabledButton("Implant machine", "The machine is dark. Ellis hasn't got it powered yet")
+		return
+	
+	if(GM.pc.getLocation() == "cyberlab_records"):
+		if(stage < 4):
+			return
+		if(getModuleFlag("CyberneticsModule", "lastSalvageDay", -1) == GM.main.getDays()):
+			addDisabledButton("Salvage", "You've already picked through what's easy to reach today")
+		elif(GM.pc.getStamina() < 20):
+			addDisabledButton("Salvage", "You're too tired to dig through junk right now")
+		else:
+			addButtonWithChecks("Salvage", "Search the lab for parts you could use for implants", "salvage", [], [ButtonChecks.NotLate, ButtonChecks.NotHandsBlocked])
 		return
 	
 	saynn("Ellis is here, hunched over one of the benches.")
@@ -30,7 +45,10 @@ func run(_triggerID, _args):
 		else:
 			addButtonWithChecks("Build shaft", "Help Ellis build the elevator shaft for a few hours", "shaft", [], [ButtonChecks.NotLate, ButtonChecks.NotHandsBlocked])
 	
-	addDisabledButton("Workbench", "The fabricators are still dormant. Ellis is working on it")
+	if(stage >= 5):
+		addButtonUnlessLate("Workbench", "Build cybernetic implants with Ellis", "workbench")
+	else:
+		addDisabledButton("Workbench", "The fabricators are still dormant. They need more power than the crawlway cables can carry")
 
 func getPriority():
 	return 0
@@ -40,3 +58,9 @@ func onButton(_method, _args):
 		runScene("CyberEllisTalkScene")
 	if(_method == "shaft"):
 		runScene("CyberShaftWorkScene")
+	if(_method == "workbench"):
+		runScene("CyberWorkbenchScene")
+	if(_method == "implant"):
+		runScene("CyberImplantMachineScene")
+	if(_method == "salvage"):
+		runScene("CyberSalvageScene")
