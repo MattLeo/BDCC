@@ -29,6 +29,7 @@ func getFlags():
 		"askedAboutLab": flag(FlagType.Bool),
 		"lastSalvageDay": flag(FlagType.Number),
 		"installedImplants": flag(FlagType.Dict), # {location: implantID}
+		"ellisGone": flag(FlagType.Bool), # set by other mods when Ellis is no longer around
 	}
 
 func _init():

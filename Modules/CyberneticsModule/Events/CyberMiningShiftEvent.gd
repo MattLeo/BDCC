@@ -20,7 +20,7 @@ func react(_triggerID, _args):
 		var inventory = GM.pc.getInventory()
 		if(RNG.chance(40)):
 			var _ok = inventory.addXOfItemID("CyberScrapAlloy", 1)
-			addMessage("You found a chunk of scrap alloy in the rock and pocketed it for Ellis.")
+			addMessage("You found a chunk of scrap alloy in the rock and pocketed it for the workbench.")
 		if(RNG.chance(15)):
 			var _ok2 = inventory.addXOfItemID("CyberCircuitBoard", 1)
 			addMessage("You found an old circuit board buried in the rubble.")

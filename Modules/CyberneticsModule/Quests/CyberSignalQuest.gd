@@ -38,7 +38,7 @@ func getProgress():
 		result.append("The crawl tunnel is too unstable to keep using. Ellis wants to build a proper elevator shaft and entrance. I can help him in the lab's workshop, once a day. Shaft progress: "+str(shaft)+"/"+str(CyberMod.SHAFT_NEEDED))
 	if(stage >= 5):
 		result.append("The elevator shaft is finished. The old lab is now a stop on the main elevator.")
-		result.append("With the lab powered, Ellis and I can build cybernetic implants at the workbench and install them with the implant machine. Materials can be salvaged in the lab's records room or found while mining.")
+		result.append("With the lab powered, I can build cybernetic implants at the workbench and install them with the implant machine. Materials can be salvaged in the lab's records room or found while mining.")
 	
 	return result
 

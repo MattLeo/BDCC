@@ -26,9 +26,8 @@ func takeMaterials(recipe:Dictionary):
 
 func _run():
 	if(state == ""):
-		addCharacter("cyberengineer")
-		playAnimation(StageScene.Duo, "stand", {npc="cyberengineer"})
-		saynn("You step up to one of the fabrication benches. Ellis wanders over and taps a screen awake, bringing up a list of schematics he has managed to translate.")
+		playAnimation(StageScene.Solo, "stand")
+		saynn("You step up to one of the fabrication benches and tap its screen awake. It brings up a list of translated schematics, each with neat handwritten notes taped next to it explaining which button does what.")
 		
 		var inventory = GM.pc.getInventory()
 		var lines = []
@@ -36,7 +35,7 @@ func _run():
 			lines.append(CyberImplantDB.MATERIAL_NAMES[itemID].capitalize()+": "+str(inventory.getXOfTotal(itemID)))
 		saynn("Your materials:\n"+Util.join(lines, "\n"))
 		
-		saynn("[say=cyberengineer]Pick one. I'll handle the fine work. You hold things.[/say]")
+		saynn("The robotic arms over the bench twitch and unfold, waiting for you to pick something. They handle the fine work. You just have to feed them parts and hold things still.")
 		
 		for implantID in CyberImplantDB.getImplantIDs():
 			var implant = CyberImplantDB.getImplant(implantID)
@@ -63,7 +62,7 @@ func _react(_action: String, _args):
 		newItem.setImplantID(implantID)
 		GM.pc.getInventory().addItem(newItem)
 		processTime(60 * 60)
-		addMessage("You and Ellis built: "+implant["name"]+". It's in your inventory, ready to be installed.")
+		addMessage("You built: "+implant["name"]+". It's in your inventory, ready to be installed.")
 		return
 	
 	setState(_action)

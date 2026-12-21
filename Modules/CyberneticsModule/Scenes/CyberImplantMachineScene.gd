@@ -7,9 +7,8 @@ func _init():
 
 func _run():
 	if(state == ""):
-		addCharacter("cyberengineer")
-		playAnimation(StageScene.Duo, "stand", {npc="cyberengineer"})
-		saynn("The implant machine hums softly, its ring of surgical arms folded up above the reclined chair. Ellis is at the control panel, pretending he isn't nervous.")
+		playAnimation(StageScene.Solo, "stand")
+		saynn("The implant machine hums softly, its ring of surgical arms folded up above the reclined chair. The control panel has been set to run on its own once someone sits down.")
 		
 		var installed = CyberImplantDB.getInstalled()
 		var lines = []
@@ -22,7 +21,7 @@ func _run():
 		
 		var implantItems = GM.pc.getInventory().getAllOf("CyberImplant")
 		if(implantItems.empty()):
-			saynn("[say=cyberengineer]You don't have anything to install. Build something at the workbench first.[/say]")
+			saynn("You don't have anything to install. You need to build something at the workbench first.")
 		
 		for item in implantItems:
 			var implant = CyberImplantDB.getImplant(item.implantID)
@@ -36,23 +35,19 @@ func _run():
 		
 		for location in CyberImplantDB.LOCATIONS:
 			if(installed.has(location)):
-				addButton("Remove "+CyberImplantDB.getImplantName(installed[location]), "Have Ellis take it out. You get the implant back", "remove", [location])
+				addButton("Remove "+CyberImplantDB.getImplantName(installed[location]), "Have the machine take it out. You get the implant back", "remove", [location])
 		
 		addButton("Leave", "Step away from the machine", "endthescene")
 	
 	if(state == "installed"):
-		saynn("You lie back in the chair. Ellis straps your arms down, mutters an apology, and presses a button.")
+		saynn("You lie back in the chair. Padded straps close around your arms, and a countdown ticks away on the control panel.")
 		
-		saynn("The surgical arms unfold around you. There's a cold spray, a sharp pressure, then a long, deep ache as something settles into place. When the arms finally retract, Ellis checks a readout, then checks it again.")
-		
-		saynn("[say=cyberengineer]Readings are good. It's.. working. You might feel sore for a while.[/say]")
+		saynn("The surgical arms unfold around you. There's a cold spray, a sharp pressure, then a long, deep ache as something settles into place. When the arms finally retract, the panel runs through a list of checks and marks every one of them green. The straps let go. You will be sore for a while, but it's working.")
 		
 		addButton("Continue", "Get up from the chair", "")
 	
 	if(state == "removed"):
-		saynn("Ellis runs the machine in reverse. It's just as unpleasant as going in. Afterwards he hands you the implant, cleaned and sealed in a pouch.")
-		
-		saynn("[say=cyberengineer]Keep it somewhere safe. Or don't. Your call.[/say]")
+		saynn("The machine runs the whole procedure in reverse. It's just as unpleasant as going in. Afterwards a small tray slides out of the panel with the implant on it, cleaned and sealed in a pouch.")
 		
 		addButton("Continue", "Get up from the chair", "")
 

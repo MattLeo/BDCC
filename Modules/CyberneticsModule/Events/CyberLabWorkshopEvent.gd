@@ -20,7 +20,7 @@ func run(_triggerID, _args):
 		if(stage >= 5):
 			addButtonUnlessLate("Implant machine", "Install or remove cybernetic implants", "implant")
 		else:
-			addDisabledButton("Implant machine", "The machine is dark. Ellis hasn't got it powered yet")
+			addDisabledButton("Implant machine", "The machine is dark. It needs more power than the lab has right now")
 		return
 	
 	if(GM.pc.getLocation() == "cyberlab_records"):
@@ -34,8 +34,11 @@ func run(_triggerID, _args):
 			addButtonWithChecks("Salvage", "Search the lab for parts you could use for implants", "salvage", [], [ButtonChecks.NotLate, ButtonChecks.NotHandsBlocked])
 		return
 	
-	saynn("Ellis is here, hunched over one of the benches.")
-	addButtonUnlessLate("Ellis", "Talk with the engineer", "talk")
+	if(!getModuleFlag("CyberneticsModule", "ellisGone", false)):
+		saynn("Ellis is here, hunched over one of the benches.")
+		addButtonUnlessLate("Ellis", "Talk with the engineer", "talk")
+	else:
+		saynn("The bench Ellis used to hunch over is empty. His tools are still lined up by size.")
 	
 	if(stage == 4):
 		if(getModuleFlag("CyberneticsModule", "lastShaftWorkDay", -1) == GM.main.getDays()):
@@ -46,7 +49,7 @@ func run(_triggerID, _args):
 			addButtonWithChecks("Build shaft", "Help Ellis build the elevator shaft for a few hours", "shaft", [], [ButtonChecks.NotLate, ButtonChecks.NotHandsBlocked])
 	
 	if(stage >= 5):
-		addButtonUnlessLate("Workbench", "Build cybernetic implants with Ellis", "workbench")
+		addButtonUnlessLate("Workbench", "Build cybernetic implants", "workbench")
 	else:
 		addDisabledButton("Workbench", "The fabricators are still dormant. They need more power than the crawlway cables can carry")
 

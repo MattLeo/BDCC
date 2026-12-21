@@ -5,7 +5,7 @@ func _init():
 
 func _run():
 	if(state == ""):
-		saynn("You start digging through the lab's abandoned rooms, prying open cabinets and pulling apart broken machines for anything Ellis could use.")
+		saynn("You start digging through the lab's abandoned rooms, prying open cabinets and pulling apart broken machines for anything you could use at the workbench.")
 		
 		addButton("Salvage", "Spend a couple of hours salvaging", "salvage")
 		addButton("Leave", "Maybe later", "endthescene")

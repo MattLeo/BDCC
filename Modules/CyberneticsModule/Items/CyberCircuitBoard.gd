@@ -7,4 +7,4 @@ func getVisibleName():
 	return "Circuit board"
 
 func getDescription():
-	return "A strange, layered circuit board in a design you've never seen. Ellis can repurpose these for implants."
+	return "A strange, layered circuit board in a design you've never seen. These can be repurposed for implants."
