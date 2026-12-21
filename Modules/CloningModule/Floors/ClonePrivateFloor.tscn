@@ -1,0 +1,59 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Game/World/GameRoom.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Game/World/SubWorld.tscn" type="PackedScene" id=2]
+
+[node name="ClonePrivateFloor" instance=ExtResource( 2 )]
+
+[node name="CloneprivateOps" parent="." index="0" instance=ExtResource( 1 )]
+roomName = "Operating room"
+roomID = "cloneprivate_ops"
+roomDescription = "A cold, bright room with a steel table in the middle. The straps hang loose now. Ellis lies still beside it with a folded sheet under his head. The nurse is out cold in the corner."
+roomColor = 2
+
+[node name="CloneprivateCorridor" parent="." index="1" instance=ExtResource( 1 )]
+position = Vector2( 0, -64 )
+roomName = "Private corridor"
+roomID = "cloneprivate_corridor"
+roomDescription = "A clean corridor without any signs, numbers or cameras. The floor is carpeted. Somebody wanted this place to be quiet."
+roomColor = 7
+
+[node name="CloneprivateHolding" parent="." index="2" instance=ExtResource( 1 )]
+position = Vector2( -64, -64 )
+roomName = "Holding room"
+roomID = "cloneprivate_holding"
+roomDescription = "Four empty cells with glass walls. Each has a chart clipped to the door. All of the charts end with the same line: 'Responds to simple commands.'"
+roomColor = 7
+roomSprite = 4
+
+[node name="CloneprivateGuardpost" parent="." index="3" instance=ExtResource( 1 )]
+position = Vector2( 0, -128 )
+roomName = "Guard post"
+roomID = "cloneprivate_guardpost"
+roomDescription = "A checkpoint with a desk, a rack of batons and a half-eaten lunch."
+roomColor = 2
+roomSprite = 1
+
+[node name="CloneprivateOffice" parent="." index="4" instance=ExtResource( 1 )]
+position = Vector2( 64, -128 )
+roomName = "Records office"
+roomID = "cloneprivate_office"
+roomDescription = "Filing cabinets and a terminal. Real paper, which means someone didn't want these files on any network."
+roomColor = 7
+roomSprite = 5
+
+[node name="CloneprivateJunction" parent="." index="5" instance=ExtResource( 1 )]
+position = Vector2( 0, -192 )
+roomName = "Security junction"
+roomID = "cloneprivate_junction"
+roomDescription = "Thick doors on every side, all shut except for the one you came through and the one straight ahead."
+roomColor = 2
+roomSprite = 1
+
+[node name="CloneprivateExit" parent="." index="6" instance=ExtResource( 1 )]
+position = Vector2( 0, -256 )
+roomName = "Exit door"
+roomID = "cloneprivate_exit"
+roomDescription = "The end of the private level. A single armored door leads to a service elevator that isn't on any of the station's maps."
+roomColor = 2
+roomSprite = 11

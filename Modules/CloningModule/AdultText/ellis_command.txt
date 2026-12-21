@@ -1,0 +1,13 @@
+# GIVING ELLIS ORDERS
+#
+# WHO: The player (pc, in charge) and Ellis' clone (ellis), adult, Devoted mind. Body depends on edits.
+# WHERE: The bio-lab, on the floor or against the workbench.
+# HOW WE GOT HERE: Repeatable, after the first night, Devoted mind only.
+# WHAT HAPPENS: Dominance and submission. The player gives orders, Ellis carries them out precisely.
+# SUBTEXT: Praise matters more than anything. Ellis finds peace in clear instructions, after a lifetime of people being confusing. The player holds real power here and should feel its weight at least once.
+# ENDS WITH: Praise, and Ellis visibly settling.
+# SECTIONS: penis, vagina (what Ellis has), or just default
+#
+# TAGS: [say=pc]..[/say], {ellis.name} {ellis.he} {ellis.him} {ellis.his} {ellis.verbS('look')} [say=ellis]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+

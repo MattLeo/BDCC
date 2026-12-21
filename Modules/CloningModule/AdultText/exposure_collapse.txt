@@ -1,0 +1,13 @@
+# LOST TO THE RADIATION
+#
+# WHO: The player (pc), a feral inmate (npc) and a feral engineer (npc2), both adults with random bodies.
+# WHERE: Deep in the sealed shaft.
+# HOW WE GOT HERE: Radiation exposure reached 100% and the player pressed "Let go" instead of running.
+# WHAT HAPPENS: A threesome with no fight and no dominance. The ferals treat the player as one of their own.
+# SUBTEXT: Belonging. It should feel good, warm and a bit horrifying in hindsight. The player's inner voice gets simpler as it goes on, until there are barely any words left.
+# ENDS WITH: No thoughts at all. The next scene has guards find the player laughing at nothing.
+# SECTIONS: pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say], {npc.name} {npc.he} {npc.him} {npc.his} {npc.verbS('look')} [say=npc]..[/say], {npc2.name} {npc2.he} {npc2.him} {npc2.his} {npc2.verbS('look')} [say=npc2]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+

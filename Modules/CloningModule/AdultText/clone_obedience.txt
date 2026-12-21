@@ -1,0 +1,13 @@
+# TESTING A DEVOTED CLONE
+#
+# WHO: The player (pc, in charge) and a freshly grown clone (npc) of any NPC the player scanned. Fully grown adult with the source's adult memories and personality. Body depends on the source and the edits.
+# WHERE: The cloning chamber, next to the open vat, still wet from the gel.
+# HOW WE GOT HERE: Only for clones grown with a Devoted mind that the player chose to keep as a slave, and only if the player presses "Test them".
+# WHAT HAPPENS: The player tries out how far the clone's devotion goes.
+# SUBTEXT: They remember a whole life in which the player was not the center of everything, and now the player is. They aren't scared of that. The player might be.
+# ENDS WITH: The clone waiting for the next order. After this they are taken to the player's cell.
+# SECTIONS: penis, vagina (what the clone has), or just default
+#
+# TAGS: [say=pc]..[/say], {npc.name} {npc.he} {npc.him} {npc.his} {npc.verbS('look')} [say=npc]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+

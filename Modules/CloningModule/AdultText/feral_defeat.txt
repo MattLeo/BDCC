@@ -1,0 +1,13 @@
+# OVERPOWERED BY A FERAL
+#
+# WHO: The player (pc) and a random feral (npc), an adult inmate or engineer. Body and gender are random.
+# WHERE: The sealed shaft. Hot, dark, violet light in the rock.
+# HOW WE GOT HERE: The player lost the fight, or pressed "Give in".
+# WHAT HAPPENS: The feral pins the player and has them, fast and rough, then both pass out.
+# SUBTEXT: Nobody is really in control. The radiation turns fear into want, for the player too. Losing yourself is the scary part, not the feral. The feral should have one flicker of the person they used to be.
+# ENDS WITH: The player blacking out. The next scene wakes them up by the blast door.
+# SECTIONS: npc_penis, npc_vagina (what the feral has), or just default
+#
+# TAGS: [say=pc]..[/say], {npc.name} {npc.he} {npc.him} {npc.his} {npc.verbS('look')} [say=npc]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+

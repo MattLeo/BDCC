@@ -1,0 +1,12 @@
+# ANOTHER NIGHT WITH ELLIS
+#
+# WHO: The player (pc) and Ellis' clone (ellis), adult, Open mind. Body depends on edits.
+# WHERE: The living quarters in the bio-lab.
+# HOW WE GOT HERE: Repeatable, after the first night. Keep it short, the player will see it many times.
+# SUBTEXT: Comfortable now. Ellis has started to take the lead sometimes and is a little proud of it. Treats what the player likes as data worth collecting, and admits it.
+# ENDS WITH: Falling asleep, or going back to work with messy hair.
+# SECTIONS: penis, vagina (what Ellis has), or just default
+#
+# TAGS: [say=pc]..[/say], {ellis.name} {ellis.he} {ellis.him} {ellis.his} {ellis.verbS('look')} [say=ellis]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+

@@ -1,0 +1,54 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Game/World/GameRoom.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Game/World/SubWorld.tscn" type="PackedScene" id=2]
+
+[node name="CloneBioLabFloor" instance=ExtResource( 2 )]
+
+[node name="ClonelabEntry" parent="." index="0" instance=ExtResource( 1 )]
+roomName = "Bio-lab airlock"
+roomID = "clonelab_entry"
+roomDescription = "A wide airlock with doors that look grown rather than built. One side leads back to the core chamber, the other into the bio-lab."
+roomSprite = 3
+roomColor = 8
+
+[node name="ClonelabHall" parent="." index="1" instance=ExtResource( 1 )]
+position = Vector2( 0, -64 )
+roomName = "Bio-lab"
+roomID = "clonelab_hall"
+roomDescription = "A round hall with a domed ceiling. Dead vines, or maybe cables, hang from the walls and gather around a central pillar that carries power to the rest of the lab."
+roomColor = 1
+
+[node name="ClonelabBench" parent="." index="2" instance=ExtResource( 1 )]
+position = Vector2( -64, -64 )
+roomName = "Genetics bench"
+roomID = "clonelab_bench"
+roomDescription = "Long counters full of sample trays, tiny robotic arms and glass that never seems to gather dust. One of the counters is still clean enough to work on."
+roomColor = 1
+roomSprite = 1
+
+[node name="ClonelabArchive" parent="." index="3" instance=ExtResource( 1 )]
+position = Vector2( 64, -64 )
+roomName = "Archive"
+roomID = "clonelab_archive"
+roomDescription = "Columns of stacked crystal plates, each as thin as a fingernail. Some of them glow. Most are cracked. A reading desk stands between them, sized for somebody much taller than you."
+roomColor = 1
+roomSprite = 5
+
+[node name="ClonelabChamber" parent="." index="4" instance=ExtResource( 1 )]
+position = Vector2( 0, -128 )
+roomName = "Cloning chamber"
+roomID = "clonelab_chamber"
+roomDescription = "A single glass vat takes up the middle of the room, tall enough for anyone. Thick tubes run from it into the floor. A control pillar stands next to it, waiting for a profile."
+roomColor = 4
+roomSprite = 4
+canEast = false
+
+[node name="ClonelabQuarters" parent="." index="5" instance=ExtResource( 1 )]
+position = Vector2( 64, -128 )
+roomName = "Living quarters"
+roomID = "clonelab_quarters"
+roomDescription = "A small room with a bed carved straight out of the wall, rounded and padded with something soft that never went bad. There's a table, a washbasin, and one chair. Whoever lived here lived alone."
+roomColor = 1
+roomSprite = 10
+canWest = false

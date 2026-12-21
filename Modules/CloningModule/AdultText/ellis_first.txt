@@ -1,0 +1,13 @@
+# FIRST NIGHT WITH ELLIS
+#
+# WHO: The player (pc) and Ellis' clone (ellis), an adult with the original's memories. Body depends on the player's DNA edits, so avoid fixed pronouns.
+# WHERE: The living quarters in the bio-lab. One narrow bed carved out of the wall.
+# HOW WE GOT HERE: Only if the clone was grown with an Open or Devoted mind, lives in the lab, and the player flirted.
+# SUBTEXT, OPEN: Two people who survived something. Ellis is shy, dry and overthinks everything, and chooses this. Ellis remembers dying. Being touched is proof of being alive. Humor and nerves, then real tenderness.
+# SUBTEXT, DEVOTED: Ellis wants to be told what to do, and knows exactly why: the player wrote it into the DNA. There's relief in it, and a small question neither of you asks out loud. The player leads.
+# ENDS WITH: Lying together in the narrow bed. The next scene is the quiet talk afterwards.
+# SECTIONS: open_penis, open_vagina, open, devoted_penis, devoted_vagina, devoted (what Ellis has), or just default
+#
+# TAGS: [say=pc]..[/say], {ellis.name} {ellis.he} {ellis.him} {ellis.his} {ellis.verbS('look')} [say=ellis]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+

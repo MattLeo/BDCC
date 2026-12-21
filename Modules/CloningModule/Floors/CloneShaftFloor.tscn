@@ -1,0 +1,89 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Game/World/GameRoom.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Game/World/SubWorld.tscn" type="PackedScene" id=2]
+
+[node name="CloneShaftFloor" instance=ExtResource( 2 )]
+
+[node name="CloneshaftGate" parent="." index="0" instance=ExtResource( 1 )]
+roomName = "Sealed shaft"
+roomID = "cloneshaft_gate"
+roomDescription = "A steel blast door has been bolted over the mouth of this shaft, covered in warning signs that all say something different: gas, flooding, unstable ceiling. None of them mention the scratches on the inside of the door."
+roomSprite = 3
+roomColor = 7
+
+[node name="CloneshaftRails" parent="." index="1" instance=ExtResource( 1 )]
+position = Vector2( 0, 64 )
+roomName = "Abandoned rails"
+roomID = "cloneshaft_rails"
+roomDescription = "Minecart rails run down into the dark. Work lamps have been smashed one after another, as if somebody walked along the wall and hated each of them personally. The air is warm. Asteroids aren't supposed to be warm."
+roomColor = 8
+
+[node name="CloneshaftFork" parent="." index="2" instance=ExtResource( 1 )]
+position = Vector2( 0, 128 )
+roomName = "Fork"
+roomID = "cloneshaft_fork"
+roomDescription = "The tunnel splits around a thick pillar of rock. Torn uniforms hang from the supports like flags, orange, red and yellow all mixed together. To the west there's a small changing room. The main shaft keeps going down."
+roomColor = 8
+
+[node name="CloneshaftLockers" parent="." index="3" instance=ExtResource( 1 )]
+position = Vector2( -64, 128 )
+roomName = "Changing room"
+roomID = "cloneshaft_lockers"
+roomDescription = "A row of dented lockers and a bench. Shift schedules are still pinned to the wall. Somebody crossed out all the names and wrote the same word over and over, in a language that nobody on this station speaks."
+roomColor = 8
+roomSprite = 4
+
+[node name="CloneshaftBunk" parent="." index="4" instance=ExtResource( 1 )]
+position = Vector2( 0, 192 )
+roomName = "Nest"
+roomID = "cloneshaft_bunk"
+roomDescription = "Mattresses, tarps and ripped clothing have been dragged into a pile big enough for ten people. It smells like sweat and sex. Whoever sleeps here doesn't seem to do much sleeping."
+roomColor = 8
+roomSprite = 10
+
+[node name="CloneshaftCollapse" parent="." index="5" instance=ExtResource( 1 )]
+position = Vector2( 0, 256 )
+roomName = "Partial collapse"
+roomID = "cloneshaft_collapse"
+roomDescription = "Half of the ceiling has come down here. The rubble has been pushed aside by hand, and some of the rocks have dark smears on them. To the east, a narrow side vein leads towards the sound of a dripping pipe."
+roomColor = 8
+
+[node name="CloneshaftDrill" parent="." index="6" instance=ExtResource( 1 )]
+position = Vector2( 64, 256 )
+roomName = "Drill bay"
+roomID = "cloneshaft_drill"
+roomDescription = "A heavy mining drill sits at the end of the vein, its bit melted into a smooth, glassy lump. It hit something much harder than rock."
+roomColor = 8
+roomSprite = 4
+
+[node name="CloneshaftForeman" parent="." index="7" instance=ExtResource( 1 )]
+position = Vector2( 0, 320 )
+roomName = "Loading area"
+roomID = "cloneshaft_foreman"
+roomDescription = "A wide cavern where the minecarts used to be loaded. The carts have been stacked into a crude barricade with a single gap in the middle. Behind it, someone has built themselves a throne out of ore crates."
+roomColor = 2
+roomSprite = 11
+
+[node name="CloneshaftGlow" parent="." index="8" instance=ExtResource( 1 )]
+position = Vector2( 0, 384 )
+roomName = "Glowing vein"
+roomID = "cloneshaft_glow"
+roomDescription = "Thin violet lines run through the rock here, pulsing slowly like veins. Your teeth ache. Every shadow has a second, fainter shadow next to it."
+roomColor = 4
+
+[node name="CloneshaftExcavator" parent="." index="9" instance=ExtResource( 1 )]
+position = Vector2( -64, 384 )
+roomName = "Excavator wreck"
+roomID = "cloneshaft_excavator"
+roomDescription = "An excavator lies on its side, its scoop still buried in a wall that isn't rock at all, but pale, seamless panels. Something behind them was torn open. The violet light is strongest around the hole."
+roomColor = 4
+roomSprite = 4
+
+[node name="CloneshaftCore" parent="." index="10" instance=ExtResource( 1 )]
+position = Vector2( 0, 448 )
+roomName = "Core chamber"
+roomID = "cloneshaft_core"
+roomDescription = "The rock ends and a perfectly round chamber begins. In the middle of it, a ring of pale metal hangs in the air without touching anything. On the far side of the chamber, there is a tall sealed door with an eye inside a gear engraved on it."
+roomColor = 4
+roomSprite = 4

@@ -1,0 +1,13 @@
+# THE FOREMAN'S PRIZE
+#
+# WHO: The player (pc) and The Foreman (npc), an adult male canine, huge, canine penis.
+# WHERE: His throne of ore crates in the loading area.
+# HOW WE GOT HERE: The player lost to the mini-boss or gave in to him.
+# WHAT HAPPENS: He carries the player to his throne and claims them in front of whoever is watching from the dark.
+# SUBTEXT: Possession. He was the shift boss, and the radiation only left him the part that owns things: "Mine". Slow and smug where the other ferals are frantic. He talks in short, broken sentences and shift-work words.
+# ENDS WITH: The player blacking out.
+# SECTIONS: pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say], {npc.name} {npc.he} {npc.him} {npc.his} {npc.verbS('look')} [say=npc]..[/say]
+# Lines starting with # are never shown. Paste the scene below this line.
+
