@@ -1,0 +1,14 @@
+# COMPLETE SURRENDER
+#
+# WHO: The player (pc, in charge) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: Anywhere in the wing. The whole wing reacts to them by now.
+# HOW WE GOT HERE: Domination route, Domination 20 (the maximum). Repeatable. Keeper has opened the last closed door, the one to the ring itself.
+# WHAT HAPPENS: The most intense scene of this route. The player commands by thought alone and can use the dial, the restraints or neither.
+# SUBTEXT: Total trust. Keeper no longer keeps a hiding place for when the player leaves, because the player isn't leaving. The player feels how much power this is and handles it with care, even while being rough.
+# KEEP IN MIND: Keeper agreed to this and has a stop word, "goodnight".
+# ENDS WITH: All of the lights coming back on when the player allows it, and the two of them holding each other.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

@@ -1,0 +1,13 @@
+# UNDER TWO SUNS
+#
+# WHO: The player (pc) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: On cushions in front of the window in Keeper's room, from sunset to sunrise over a world that is long gone.
+# HOW WE GOT HERE: Romance route, Love 20 (the maximum). Repeatable. They have told each other that they are staying.
+# WHAT HAPPENS: A whole night together. The most emotional scene of this route.
+# SUBTEXT: Home. Keeper used to look at this window and think about who left. Now Keeper forgets to look at it. There's no nervousness and no hurry left. The link between them is always a little bit open.
+# ENDS WITH: Sunrise, with both of them still awake.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

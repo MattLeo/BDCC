@@ -1,0 +1,14 @@
+# HELD BY THE CRADLE
+#
+# WHO: The player (pc, in charge) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: The embedding cradle, a padded pit surrounded by thin metal arms that hold on to wrists, ankles or anything else on the player's signal.
+# HOW WE GOT HERE: Domination route, Domination 10 or higher. Repeatable. Keeper asked for this.
+# WHAT HAPPENS: The arms restrain Keeper, and the player does whatever they want.
+# SUBTEXT: Taking the place back. This is where the builders put Keeper into the ring without asking. This time it happens because Keeper asked for it, with somebody who stays. Being held still is the opposite of being abandoned.
+# KEEP IN MIND: Keeper agreed to this and has a stop word, "goodnight".
+# ENDS WITH: The arms letting go, and Keeper not moving away.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

@@ -1,0 +1,14 @@
+# GIVING ORDERS
+#
+# WHO: The player (pc, in charge) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: The quiet hall or Keeper's room.
+# HOW WE GOT HERE: Domination route, Domination 6 or higher. Repeatable. Keeper has just agreed that this body belongs to the player.
+# WHAT HAPPENS: The player gives orders and Keeper carries them out exactly.
+# SUBTEXT: Relief. Keeper carried everything alone for four thousand years, asked for this, and enjoys being told when to start and when to stop. Praise hits harder than anything else. Keeper is eager and a bit smug about being good at it. The player is firm and pays close attention.
+# KEEP IN MIND: Keeper agreed to this and has a stop word, "goodnight".
+# ENDS WITH: Permission to stop, and praise.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

@@ -1,0 +1,13 @@
+# GOING TO BED
+#
+# WHO: The player (pc) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: Keeper's room in the third wing. A wide, round bed full of cushions, and a window with a view of two setting suns.
+# HOW WE GOT HERE: Romance route, Love 6 or higher. Repeatable, once per day. The first kiss has just happened (already written).
+# WHAT HAPPENS: They sleep together. It should work as a first time and as a later one, so keep any "first time" lines light, or keep the scene short.
+# SUBTEXT: Curiosity. Keeper has listened to people for four thousand years and knows everything about this except what it feels like. The player gets to be the one who shows it. Keeper is funny, honest and says out loud what most people only think. The lights in the room give away what Keeper feels.
+# ENDS WITH: The two of them lying among the cushions, with the lights slowly calming down.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

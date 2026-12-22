@@ -1,0 +1,62 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://Game/World/GameRoom.tscn" type="PackedScene" id=1]
+[ext_resource path="res://Game/World/SubWorld.tscn" type="PackedScene" id=2]
+
+[node name="AiwLabFloor" instance=ExtResource( 2 )]
+
+[node name="AiwlabEntry" parent="." index="0" instance=ExtResource( 1 )]
+roomName = "Third wing"
+roomID = "aiwlab_entry"
+roomDescription = "A long ramp ends in front of a door without a handle. There are no stairs down here. There weren't any in the other two wings either."
+roomSprite = 3
+roomColor = 8
+
+[node name="AiwlabHall" parent="." index="1" instance=ExtResource( 1 )]
+position = Vector2( 0, -64 )
+roomName = "Quiet hall"
+roomID = "aiwlab_hall"
+roomDescription = "A wide, low hall. The floor is worn into smooth, curving grooves, as if countless people had passed through here without ever lifting their feet. Dark panels line the walls, each with a small, unlit eye."
+roomColor = 4
+
+[node name="AiwlabLoom" parent="." index="2" instance=ExtResource( 1 )]
+position = Vector2( -64, -64 )
+roomName = "Persona loom"
+roomID = "aiwlab_loom"
+roomDescription = "Thousands of hair-thin threads of glass are stretched between two arches. When the light catches them, you can almost make out faces."
+roomSprite = 5
+roomColor = 4
+
+[node name="AiwlabArchive" parent="." index="3" instance=ExtResource( 1 )]
+position = Vector2( 64, -64 )
+roomName = "Echo archive"
+roomID = "aiwlab_archive"
+roomDescription = "Rows of shallow niches, each holding a single drop of dark crystal. The builders didn't store words here. They stored voices."
+roomSprite = 5
+roomColor = 4
+
+[node name="AiwlabCradle" parent="." index="4" instance=ExtResource( 1 )]
+position = Vector2( 0, -128 )
+roomName = "Embedding cradle"
+roomID = "aiwlab_cradle"
+roomDescription = "A round pit with a padded rim, surrounded by thin metal arms. This is where finished minds were given something to live in: a door, a machine, a ring."
+roomSprite = 4
+roomColor = 1
+
+[node name="AiwlabForge" parent="." index="5" instance=ExtResource( 1 )]
+position = Vector2( -64, -128 )
+roomName = "Body forge"
+roomID = "aiwlab_forge"
+roomDescription = "An empty frame in the shape of a person hangs from the ceiling. Around it wait trays of dark synthetic muscle, bundles of silver nerves and sheets of something that feels far too much like skin."
+roomSprite = 4
+roomColor = 1
+canEast = false
+
+[node name="AiwlabQuarters" parent="." index="6" instance=ExtResource( 1 )]
+position = Vector2( 64, -128 )
+roomName = "Keeper's room"
+roomID = "aiwlab_quarters"
+roomDescription = "Somebody carved this room for a mind that never had a body to put in it. There's a wide, round bed full of cushions, and a window that isn't really a window. It shows a sky with two suns."
+roomSprite = 10
+roomColor = 4
+canWest = false

@@ -1,0 +1,14 @@
+# THE DIAL
+#
+# WHO: The player (pc, in charge) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: Keeper's room or the quiet hall.
+# HOW WE GOT HERE: Domination route, Domination 15 or higher. Repeatable. Keeper gave the player a coin-sized dial that sets how much this body feels. It only works in the player's hand.
+# WHAT HAPPENS: Teasing, edging and overstimulation. The player controls every bit of it with a turn of the wrist.
+# SUBTEXT: Precise control. The player hardly has to touch Keeper at all, and that's the thrill for both of them. Keeper tries to stay composed and give exact reports, and fails. The player learns to read the light under Keeper's skin.
+# KEEP IN MIND: Keeper agreed to this and has a stop word, "goodnight".
+# ENDS WITH: The dial going back to where it was, very slowly.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

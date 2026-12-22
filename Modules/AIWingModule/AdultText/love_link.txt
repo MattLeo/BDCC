@@ -1,0 +1,13 @@
+# SHARING A MIND
+#
+# WHO: The player (pc) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: Keeper's room, or the core chamber next to the ring if you prefer.
+# HOW WE GOT HERE: Romance route, Love 10 or higher. Repeatable. Keeper has offered to share feelings directly, mind to mind.
+# WHAT HAPPENS: They have sex while linked. Each of them feels their own body and the other one's at the same time.
+# SUBTEXT: Being completely known. There's nowhere to hide and it turns out that nobody needs to. Keeper is afraid the player will find the four thousand years in there and be scared off. The player finds them, and stays. Play with the point of view: who is touching whom gets blurry.
+# ENDS WITH: The link fading, and both of them missing it a little.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+

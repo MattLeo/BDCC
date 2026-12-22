@@ -1,0 +1,13 @@
+# TUNING THE SENSES
+#
+# WHO: The player (pc) and the android (ai), an adult mind that is thousands of years old in an adult body. The body, name and pronouns depend on the player's design, so avoid fixed pronouns.
+# WHERE: Keeper's room, with Keeper lying down.
+# HOW WE GOT HERE: Romance route, Love 15 or higher. Repeatable. Keeper kept this body's senses turned down until now and wants to stop being careful.
+# WHAT HAPPENS: The player explores Keeper's body one place at a time while Keeper turns each sense up to full.
+# SUBTEXT: Trust and patience. The player gives all of the attention and doesn't ask for anything back until Keeper insists on it. Keeper starts out describing everything precisely and slowly runs out of words.
+# ENDS WITH: Keeper saying the player's name, and then asking for a moment to remember how thinking works.
+# SECTIONS: ai_both, ai_penis, ai_vagina (what the android has), pc_penis, pc_vagina (what the player has), or just default
+#
+# TAGS: [say=pc]..[/say] [say=ai]..[/say] {ai.name} {ai.he} {ai.him} {ai.his} {ai.verbS('look')}
+# Lines starting with # are never shown. Paste the scene below this line.
+
