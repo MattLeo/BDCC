@@ -38,6 +38,7 @@ func run(_triggerID, _args):
 		addButton("Voices", "Listen to what the builders left behind", "scene", ["AiwArchiveScene", []])
 	if(roomID == "aiwlab_cradle"):
 		addButton("Cradle", "Wake one of the small minds and give it something to live in", "scene", ["AiwPersonaScene", []])
+		addButton("Weapon", "Give a mind to something that you can carry into a fight", "scene", ["AiwWeaponCradleScene", []])
 	if(roomID == "aiwlab_forge"):
 		if(stage >= module.STAGE_AWAKE):
 			addButton("Body forge", "Change the android's body", "scene", ["AiwForgeScene", []])

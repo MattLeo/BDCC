@@ -53,6 +53,9 @@ func getFlags():
 		"meter": flag(FlagType.Number),            # love or domination, 0 to METER_MAX
 		"lastInteractionDay": flag(FlagType.Number),
 		"activitiesDone": flag(FlagType.Dict),     # {activityID: times done}
+		"weaponBuilt": flag(FlagType.Bool),        # the sentient weapon, see AiwWeaponDB.gd
+		"weaponActive": flag(FlagType.Text),       # the mind that's in it right now
+		"weaponMinds": flag(FlagType.Dict),        # {mindID: {name, bond, ..}}
 		"precursorRecord": flag(FlagType.Bool),    # the final leg of the story starts from this
 	}
 
@@ -73,9 +76,15 @@ func _init():
 		path+"Scenes/AiwKeeperScene.gd",
 		path+"Scenes/AiwRecordScene.gd",
 		path+"Scenes/AiwAdultSlotScene.gd",
+		path+"Scenes/AiwWeaponCradleScene.gd",
+		path+"Scenes/AiwWeaponTalkScene.gd",
 	]
 	characters = [
 		path+"Characters/AiwRing.gd",
+		path+"Characters/AiwWeaponVoice.gd",
+	]
+	items = [
+		path+"Items/AiwWeapon.gd",
 	]
 	events = [
 		path+"Events/AiwStoryEvent.gd",
@@ -86,6 +95,8 @@ func _init():
 	]
 	attacks = [
 		path+"Attacks/AiwDischargeAttack.gd",
+		path+"Attacks/AiwWeaponAttack.gd",
+		path+"Attacks/AiwWeaponSpecialAttack.gd",
 	]
 	skills = [
 		path+"Skills/AiwIntegrationSkill.gd",
